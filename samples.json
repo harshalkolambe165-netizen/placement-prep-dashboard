@@ -1,0 +1,30 @@
+[
+    {
+        "company": "DemoTech",
+        "role": "Frontend Developer",
+        "status": "Applied",
+        "skills": ["HTML", "CSS", "JavaScript", "React"],
+        "link": ""
+    },
+    {
+        "company": "Sample Labs",
+        "role": "Web Developer",
+        "status": "Interview",
+        "skills": ["HTML", "CSS", "JavaScript", "Git"],
+        "link": ""
+    },
+    {
+        "company": "Example Systems",
+        "role": "React Developer",
+        "status": "Saved",
+        "skills": ["React", "JavaScript", "CSS", "Git"],
+        "link": ""
+    },
+    {
+        "company": "Demo Software",
+        "role": "Full Stack Developer",
+        "status": "Applied",
+        "skills": ["JavaScript", "React", "Node.js", "MongoDB"],
+        "link": ""
+    }
+]

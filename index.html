@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Placement Prep Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Placement Prep Dashboard</h1>
+            <p>Manage your job applications and track your skills.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Dashboard Overview -->
+
+        <div class="overview">
+
+            <div class="card">
+                <p>Total Applications</p>
+                <h2 id="totalCount">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Saved</p>
+                <h2 id="savedCount">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Applied</p>
+                <h2 id="appliedCount">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Interview</p>
+                <h2 id="interviewCount">0</h2>
+            </div>
+
+        </div>
+
+        <div class="dashboard">
+
+            <!-- Application Form -->
+
+            <section class="form-box">
+
+                <h2>Add Application</h2>
+
+                <form id="applicationForm">
+
+                    <div class="input-group">
+                        <label for="company">Company Name</label>
+
+                        <input type="text" id="company"
+                            placeholder="Enter company name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="role">Job Role</label>
+
+                        <input type="text" id="role"
+                            placeholder="Enter job role" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="status">Application Status</label>
+
+                        <select id="status">
+                            <option value="Saved">Saved</option>
+                            <option value="Applied">Applied</option>
+                            <option value="Interview">Interview</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="jobLink">Job Link (Optional)</label>
+
+                        <input type="url" id="jobLink"
+                            placeholder="https://example.com">
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label for="skills">Required Skills</label>
+
+                        <input type="text" id="skills"
+                            placeholder="HTML, CSS, JavaScript, React">
+                    </div>
+
+                    <button type="submit" class="add-btn">
+                        Add Application
+                    </button>
+
+                </form>
+
+                <p id="message" role="status"></p>
+
+            </section>
+
+            <!-- Skills Section -->
+
+            <section class="skill-box">
+
+                <h2>Most Requested Skills</h2>
+
+                <p>Based on all your applications</p>
+
+                <ol id="skillList"></ol>
+
+            </section>
+
+        </div>
+
+        <!-- Application List -->
+
+        <section class="application-box">
+
+            <div class="top-section">
+
+                <h2>My Applications</h2>
+
+                <button id="sampleBtn" type="button">
+                    Load Sample Data
+                </button>
+
+            </div>
+
+            <div class="filter-section">
+
+                <input type="search" id="search"
+                    placeholder="Search company..."
+                    aria-label="Search company">
+
+                <select id="filter" aria-label="Filter by status">
+
+                    <option value="All">All Status</option>
+                    <option value="Saved">Saved</option>
+                    <option value="Applied">Applied</option>
+                    <option value="Interview">Interview</option>
+
+                </select>
+
+            </div>
+
+            <p id="resultCount"></p>
+
+            <div id="applicationList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Placement Prep Dashboard | Harshal Kolambe</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
